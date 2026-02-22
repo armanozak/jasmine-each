@@ -11,6 +11,6 @@
   "license": "ISC",
   "dependencies": {
     "decimal.js": "^10.2.0",
-    "jasmine": "^3.5.0"
+    "jasmine": "^3.6.1"
   }
 }
